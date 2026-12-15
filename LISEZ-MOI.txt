@@ -1,0 +1,44 @@
+DAT'PLOW — SWTOR OPTIMIZER v1.1 (V1 enrichie) (15 décembre 2026)
+
+HTML : ouvrir index.html dans Chrome ou Firefox. Les données sont sauvegardées
+localement quand le navigateur l'autorise. Utiliser Réglages > Exporter JSON
+pour conserver une sauvegarde et la transférer d'un appareil à l'autre.
+
+PWA : publier tous les fichiers de ce dossier ensemble à la racine d'un site
+HTTPS (par exemple GitHub Pages). Ouvrir le site, puis menu Chrome > Ajouter
+à l'écran d'accueil / Installer. Après première visite, le cache permet de
+réouvrir l'application hors connexion. Aucun serveur de données ni compte requis.
+Ne pas publier de sauvegarde JSON personnelle dans un dépôt public.
+
+Données : captures du compte au 14/12/2026, patch officiel du 15/12/2026 et
+guide de progression pré-lancement identifié dans Réglages. Les données inconnues
+sont vides. Les rendements sont issus uniquement de tes tests saisis manuellement.
+L'application ne lit pas le jeu, ne joue pas automatiquement, ne récupère pas
+les prix du GTN et ne télécharge pas les logs Parsely.
+
+MISE A JOUR V1 ENRICHIE (1.1) — LABORATOIRE ANNIHILATION
+
+Cette archive remplace le pack V1, sans changement du schéma de sauvegarde.
+Si la V1 est déjà publiée, exporter le JSON avant de remplacer les fichiers.
+Sur la même origine HTTPS, les données existantes sont conservées. Pour une
+nouvelle adresse, importer la sauvegarde JSON dans Réglages. Après mise à jour,
+fermer les onglets de l'ancienne application puis la rouvrir.
+
+Laboratoire :
+- Cycle : séquence indicative, gestion Rage/Fureur, Juyo, procs, saignements,
+  actions hors GCD, camouflage avant Désagrégation ; export CSV.
+- Priorités : saisir les états des procs pour obtenir une recommandation.
+- Burst : simuler 1 ou 2 charges du camouflage, relier aux durées de relique
+  et dopant, mesurer le coût hypothétique du retard, comparer à une tactique.
+- Tactiques A/B : consigner plusieurs mesures réelles dans des conditions
+  comparables ; aucune prédiction de BiS à partir de coefficients inventés.
+- Analyse de logs : importer deux fichiers de combat TXT, choisir joueur et
+  segment, comparer DPS, activations, critique, APM et intervalles longs.
+  Exporter le rapport JSON pour ChatGPT. Les logs bruts restent locaux.
+
+Limites : le cycle est un modèle pédagogique, pas un simulateur de DPS exact.
+Les timings/ressources/ticks sont simplifiés ; le moteur présuppose certains
+passifs et l'implant Éliminateur. Les tactiques et procs doivent être vérifiés
+en jeu en 8.0. Le lecteur de logs est expérimental, testé sur des lignes
+synthétiques ; il ne mesure pas encore précisément les uptimes ni les GCD
+perdus. Le test d'installation PWA sur téléphone n'a pas été effectué.
